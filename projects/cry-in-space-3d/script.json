@@ -1,0 +1,25 @@
+{
+  "title": "What Happens If You Cry in Space?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Canadian Space Agency — Chris Hadfield crying-in-space demonstration aboard the ISS (2013)",
+    "NASA — Surface tension and fluid behavior in microgravity",
+    "CBC News — Andrew Feustel eye irritation during STS-134 spacewalk (May 2011)",
+    "Space.com — What happens when you cry in space"
+  ],
+  "lines": [
+    { "text": "If you cry in space, your tears don't fall.", "caps": "If you *cry | in *space | your tears | don't *fall" },
+    { "text": "Without gravity, surface tension holds the liquid right on your eyeball,", "caps": "Without *gravity | surface *tension | holds the *liquid | on your *eyeball" },
+    { "text": "and it builds into a wobbling blob that keeps growing.", "caps": "A wobbling *blob | that keeps *growing" },
+    { "text": "Inside the station, you just wipe it off.", "caps": "Inside the *station | you just *wipe | it *off" },
+    { "text": "But on a spacewalk, your hands are locked inside a pressurized suit.", "caps": "But on a *spacewalk | your *hands | are *locked | inside a *suit" },
+    { "text": "In twenty eleven, astronaut Andrew Feustel got an irritant in his eye mid spacewalk.", "caps": "In twenty *eleven | astronaut *Feustel | got an *irritant | in his *eye" },
+    { "text": "The tears pooled, blurred his vision,", "caps": "The tears *pooled | blurred his *vision" },
+    { "text": "and he had to rub his face against a foam block inside his helmet just to see again.", "caps": "He had to *rub | against a *foam block | inside his *helmet | just to *see again" }
+  ]
+}

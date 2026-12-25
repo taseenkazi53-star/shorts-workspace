@@ -1,0 +1,24 @@
+{
+  "title": "What Happens When Lightning Strikes a Human?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.35,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "tension",
+  "sources": [
+    "National Weather Service, 'Lightning Safety and the Science of Strikes' (300 million volts, 50,000°F flash heat, Lichtenberg figures)",
+    "New England Journal of Medicine, 'Lichtenberg Figures Due to a Lightning Strike'",
+    "Annals of Emergency Medicine, 'Lightning Injuries: Pathophysiology and Cardiac Arrest Mechanisms'"
+  ],
+  "lines": [
+    { "text": "A single lightning bolt delivers three hundred million volts in a fraction of a millisecond.", "caps": "A lightning *strike | delivers *300M volts | in a *millisecond" },
+    { "text": "The surrounding air flash-heats to fifty thousand degrees, five times hotter than the surface of the sun!", "caps": "Air *heats up | to *50,000 degrees | hotter than the *sun!" },
+    { "text": "This instant heat flash-boils all moisture on your skin into steam,", "caps": "Flash-boils *sweat | on your *skin | into *steam" },
+    { "text": "causing an explosive vapor blast that literally shreds your clothes and shoes right off your body.", "caps": "Explosive *vapor blast | shreds *clothes and shoes | right *off your body" },
+    { "text": "Inside your chest, the immense electrical shock stops your heart completely.", "caps": "Inside your *chest | electrical *shock | stops your *heart" },
+    { "text": "The current forces red blood cells out of microscopic capillaries into your skin,", "caps": "Forces *blood cells | out of *capillaries | into your *skin" },
+    { "text": "leaving permanent branching fractal scars known as Lichtenberg figures.", "caps": "Leaving *permanent scars | known as *Lichtenberg figures" },
+    { "text": "So if you hear thunder rolling, never wait around to watch the storm!", "caps": "When you hear *thunder | never *wait around | to watch the *storm!", "gap": 0.2 }
+  ]
+}

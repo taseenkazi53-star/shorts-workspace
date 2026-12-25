@@ -1,0 +1,55 @@
+{
+ "duration": 33.41,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If you cry in space, your tears don't fall.",
+   "start": 0.35,
+   "end": 2.955
+  },
+  {
+   "i": 1,
+   "text": "Without gravity, surface tension holds the liquid right on your eyeball,",
+   "start": 3.215,
+   "end": 7.595
+  },
+  {
+   "i": 2,
+   "text": "and it builds into a wobbling blob that keeps growing.",
+   "start": 8.085,
+   "end": 11.042
+  },
+  {
+   "i": 3,
+   "text": "Inside the station, you just wipe it off.",
+   "start": 11.302,
+   "end": 13.91
+  },
+  {
+   "i": 4,
+   "text": "But on a spacewalk, your hands are locked inside a pressurized suit.",
+   "start": 14.171,
+   "end": 18.196
+  },
+  {
+   "i": 5,
+   "text": "In twenty eleven, astronaut Andrew Feustel got an irritant in his eye mid spacewalk.",
+   "start": 18.456,
+   "end": 24.0
+  },
+  {
+   "i": 6,
+   "text": "The tears pooled, blurred his vision,",
+   "start": 24.26,
+   "end": 26.48
+  },
+  {
+   "i": 7,
+   "text": "and he had to rub his face against a foam block inside his helmet just to see again.",
+   "start": 26.48,
+   "end": 32.15
+  }
+ ]
+}

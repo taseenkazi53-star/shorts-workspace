@@ -1,0 +1,55 @@
+{
+ "duration": 43.155,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A single lightning bolt delivers three hundred million volts in a fraction of a millisecond.",
+   "start": 0.35,
+   "end": 5.5
+  },
+  {
+   "i": 1,
+   "text": "The surrounding air flash-heats to fifty thousand degrees, five times hotter than the surface of the sun!",
+   "start": 5.78,
+   "end": 12.011
+  },
+  {
+   "i": 2,
+   "text": "This instant heat flash-boils all moisture on your skin into steam,",
+   "start": 12.291,
+   "end": 16.181
+  },
+  {
+   "i": 3,
+   "text": "causing an explosive vapor blast that literally shreds your clothes and shoes right off your body.",
+   "start": 16.831,
+   "end": 22.667
+  },
+  {
+   "i": 4,
+   "text": "Inside your chest, the immense electrical shock stops your heart completely.",
+   "start": 22.947,
+   "end": 27.377
+  },
+  {
+   "i": 5,
+   "text": "The current forces red blood cells out of microscopic capillaries into your skin,",
+   "start": 27.657,
+   "end": 32.507
+  },
+  {
+   "i": 6,
+   "text": "leaving permanent branching fractal scars known as Lichtenberg figures.",
+   "start": 33.157,
+   "end": 37.821
+  },
+  {
+   "i": 7,
+   "text": "So if you hear thunder rolling, never wait around to watch the storm!",
+   "start": 38.101,
+   "end": 42.055
+  }
+ ]
+}

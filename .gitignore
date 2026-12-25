@@ -1,0 +1,21 @@
+# OS & Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Heavy renders & media outputs
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.wav
+renders/
+out/
